@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Long Quiet · playtest builds</title>
+<style>
+  :root { --bg:#121414; --panel:#1b1e1d; --line:#2c302e; --text:#d8d2c4; --muted:#8d887c; --amber:#d9922e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:56px 20px 80px; }
+  h1 { font-size:2.4rem; letter-spacing:.08em; color:var(--amber); margin:0 0 6px; text-transform:uppercase; }
+  .lede { color:var(--muted); margin:0 0 40px; }
+  h2 { font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:36px 0 12px; font-weight:600; }
+  .build { display:flex; gap:16px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px 18px; margin-bottom:10px; }
+  .build.main { border-color:#5a4220; }
+  .info { flex:1; min-width:0; }
+  .label { font-weight:600; }
+  .meta { color:var(--muted); font-size:.85rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  code { font-family:ui-monospace, Consolas, monospace; font-size:.85em; }
+  a.play { flex:none; background:var(--amber); color:#151210; text-decoration:none; font-weight:700; padding:10px 22px; border-radius:4px; }
+  a.play:hover { filter:brightness(1.1); }
+  .empty { color:var(--muted); font-style:italic; }
+  .notes { color:var(--muted); font-size:.85rem; margin-top:48px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Long Quiet</h1>
+  <p class="lede">A hard, grounded survival game on a hex map. These are work-in-progress builds for playtesting: expect rough edges, and tell Lucas what broke.</p>
+
+  <h2>Latest build</h2>
+  <div id="main"><p class="empty">Loading…</p></div>
+
+  <h2>Builds under review</h2>
+  <div id="previews"><p class="empty">Loading…</p></div>
+
+  <p class="notes">Runs in a desktop browser (Chrome, Edge or Firefox); the first load downloads about 45 MB. Your save lives in this browser and is shared by every build here, so an old save may not load cleanly in a newer build. Keys: S search, I inventory, C craft, Z sleep, Space end watch, M minimap.</p>
+</main>
+<script>
+function ago(iso) {
+  const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  if (isNaN(m)) return "";
+  if (m < 60) return m + " min ago";
+  if (m < 48 * 60) return Math.round(m / 60) + " h ago";
+  return Math.round(m / 1440) + " days ago";
+}
+function card(dir, b, isMain) {
+  const el = document.createElement("div");
+  el.className = "build" + (isMain ? " main" : "");
+  const info = document.createElement("div");
+  info.className = "info";
+  const label = document.createElement("div");
+  label.className = "label";
+  label.textContent = b.label || dir;
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  const sha = (b.sha || "").slice(0, 7);
+  meta.innerHTML = (sha ? "<code></code> · " : "") + "<span></span>";
+  if (sha) meta.querySelector("code").textContent = sha;
+  meta.querySelector("span").textContent = [b.message, ago(b.updated)].filter(Boolean).join(" · ");
+  meta.title = b.message || "";
+  info.append(label, meta);
+  const a = document.createElement("a");
+  a.className = "play";
+  a.href = dir + "/";
+  a.textContent = "Play";
+  el.append(info, a);
+  return el;
+}
+fetch("builds.json", { cache: "no-store" }).then(r => r.json()).then(data => {
+  const builds = data.builds || {};
+  const mainEl = document.getElementById("main"), prevEl = document.getElementById("previews");
+  mainEl.textContent = ""; prevEl.textContent = "";
+  if (builds.main) mainEl.append(card("main", builds.main, true));
+  else mainEl.innerHTML = '<p class="empty">No build yet.</p>';
+  const previews = Object.entries(builds).filter(([d]) => d !== "main")
+    .sort((a, b) => (b[1].updated || "").localeCompare(a[1].updated || ""));
+  if (!previews.length) prevEl.innerHTML = '<p class="empty">None right now.</p>';
+  for (const [d, b] of previews) prevEl.append(card(d, b, false));
+}).catch(() => {
+  document.getElementById("main").innerHTML = '<p class="empty">Could not load the build list.</p>';
+  document.getElementById("previews").textContent = "";
+});
+</script>
+</body>
+</html>

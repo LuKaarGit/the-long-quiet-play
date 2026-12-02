@@ -1,0 +1,11 @@
+{
+  "builds": {
+    "main": {
+      "label": "Main branch",
+      "sha": "677f7ce6c07d1e53ccf1e1897fa65079afd5c0d4",
+      "message": "The Long Quiet: initial import with web playtest deploys",
+      "updated": "2026-12-02T04:26Z",
+      "pr": ""
+    }
+  }
+}
