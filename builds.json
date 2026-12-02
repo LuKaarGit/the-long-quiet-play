@@ -2,9 +2,9 @@
   "builds": {
     "main": {
       "label": "Main branch",
-      "sha": "9b2062a0c91fbdf55718121e752d80151a23e3d6",
-      "message": "CI: move to Node 24 versions of checkout and cache (#1)",
-      "updated": "2026-12-02T04:34Z",
+      "sha": "f9fab208332ceb3fea9c4d70add2e0e875dbc519",
+      "message": "CI: fix preview cleanup on PR close; sweep stale previews on deploy (#2)",
+      "updated": "2026-12-02T04:40Z",
       "pr": ""
     },
     "previews/pr-1": {
