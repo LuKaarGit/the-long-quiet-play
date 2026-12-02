@@ -6,6 +6,13 @@
       "message": "CI: fix preview cleanup on PR close; sweep stale previews on deploy (#2)",
       "updated": "2026-12-02T04:40Z",
       "pr": ""
+    },
+    "previews/pr-3": {
+      "label": "PR #3: Play well on iPhone and other phones: touch controls, phone layout, home-screen web app",
+      "sha": "7aef9506e24fe51f97587322479a519d00f99925",
+      "message": "Play well on phones: touch controls, phone layout, home-screen web app",
+      "updated": "2026-12-02T05:03Z",
+      "pr": "3"
     }
   }
 }
