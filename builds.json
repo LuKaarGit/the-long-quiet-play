@@ -6,6 +6,13 @@
       "message": "The Long Quiet: initial import with web playtest deploys",
       "updated": "2026-12-02T04:26Z",
       "pr": ""
+    },
+    "previews/pr-1": {
+      "label": "PR #1: CI: move to Node 24 versions of checkout and cache",
+      "sha": "c3ce1276be26f1e89f1e0012604854bd3588beb8",
+      "message": "CI: move to Node 24 versions of checkout and cache",
+      "updated": "2026-12-02T04:27Z",
+      "pr": "1"
     }
   }
 }
