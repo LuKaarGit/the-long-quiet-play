@@ -6,20 +6,6 @@
       "message": "CI: fix preview cleanup on PR close; sweep stale previews on deploy (#2)",
       "updated": "2026-12-02T04:40Z",
       "pr": ""
-    },
-    "previews/pr-1": {
-      "label": "PR #1: CI: move to Node 24 versions of checkout and cache",
-      "sha": "c3ce1276be26f1e89f1e0012604854bd3588beb8",
-      "message": "CI: move to Node 24 versions of checkout and cache",
-      "updated": "2026-12-02T04:27Z",
-      "pr": "1"
-    },
-    "previews/pr-2": {
-      "label": "PR #2: CI: fix preview cleanup when a PR closes",
-      "sha": "f0ab331930df31e6abe9c735950016185a619a22",
-      "message": "CI: fix preview cleanup on PR close; sweep stale previews on deploy",
-      "updated": "2026-12-02T04:38Z",
-      "pr": "2"
     }
   }
 }
