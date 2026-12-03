@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "0fb19ed911728f3457550bfc70d8b5c3f040c6c2",
-      "message": "Fix silent audio in the web build",
-      "updated": "2026-12-03T05:06Z",
+      "sha": "30020ac77888b73b141def3b85900f5ad77c73fb",
+      "message": "Keep all audio on the Master bus (fixes silence on the web)",
+      "updated": "2026-12-03T05:10Z",
       "pr": "4"
     }
   }
