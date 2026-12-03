@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "30020ac77888b73b141def3b85900f5ad77c73fb",
-      "message": "Keep all audio on the Master bus (fixes silence on the web)",
-      "updated": "2026-12-03T05:10Z",
+      "sha": "feca2230f9814f7c2d7fda97513bfeb92f2d7877",
+      "message": "Let bots and API players use the radio",
+      "updated": "2026-12-03T06:00Z",
       "pr": "4"
     }
   }
