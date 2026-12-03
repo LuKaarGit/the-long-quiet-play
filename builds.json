@@ -13,6 +13,13 @@
       "message": "Play well on phones: touch controls, phone layout, home-screen web app",
       "updated": "2026-12-02T05:03Z",
       "pr": "3"
+    },
+    "previews/pr-4": {
+      "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
+      "sha": "d5e43d4bbccc0e22ea3fc5c01858b56755f3cd84",
+      "message": "Give the game a voice: sound, a living radio, and a textured UI",
+      "updated": "2026-12-03T04:57Z",
+      "pr": "4"
     }
   }
 }
