@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "feca2230f9814f7c2d7fda97513bfeb92f2d7877",
-      "message": "Let bots and API players use the radio",
-      "updated": "2026-12-03T06:00Z",
+      "sha": "848d88bdc1566bd4befa9a9dcc1f7bc7b83af72d",
+      "message": "Fix radio playtest findings",
+      "updated": "2026-12-03T15:22Z",
       "pr": "4"
     }
   }
