@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "23a3508a8d94eec1c4e05a0e80d723b09e0073d9",
-      "message": "Line up Ruiz's Teresa broadcast; bot goes for water and fuel first",
-      "updated": "2026-12-04T05:26Z",
+      "sha": "e7a8f32f084c9d44337c5a5984ed5965af769bc8",
+      "message": "Bot keeps a real fire in the cold",
+      "updated": "2026-12-04T05:38Z",
       "pr": "4"
     }
   }
