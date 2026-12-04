@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "848d88bdc1566bd4befa9a9dcc1f7bc7b83af72d",
-      "message": "Fix radio playtest findings",
-      "updated": "2026-12-03T15:22Z",
+      "sha": "ce4a24bc749f44a38a0f38bd8dec6910e986b80e",
+      "message": "Tollmen camp rescue without 0198 on the list; bot stops hoarding",
+      "updated": "2026-12-04T02:01Z",
       "pr": "4"
     }
   }
