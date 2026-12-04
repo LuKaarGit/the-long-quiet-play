@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "e5225b1c735034f3ad3e35f4e181b7f868cab814",
-      "message": "Warn once when leaving Camp Mercer without the radio",
-      "updated": "2026-12-04T03:44Z",
+      "sha": "d0245a7cfb03cc5a0745e1df5aa369d714a67eac",
+      "message": "Teresa at the relay, Ruiz's Teresa broadcast, bot upkeep fixes",
+      "updated": "2026-12-04T05:15Z",
       "pr": "4"
     }
   }
