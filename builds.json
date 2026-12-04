@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "e7a8f32f084c9d44337c5a5984ed5965af769bc8",
-      "message": "Bot keeps a real fire in the cold",
-      "updated": "2026-12-04T05:38Z",
+      "sha": "4fab20c0be406cddef9ed0671da4e808274cef04",
+      "message": "Bot: food first, fresh hunting ground, flee gangs unarmed, keep cloth",
+      "updated": "2026-12-04T05:51Z",
       "pr": "4"
     }
   }
