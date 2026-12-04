@@ -16,9 +16,9 @@
     },
     "previews/pr-4": {
       "label": "PR #4: Give the game a voice: sound, a living radio, and a textured UI",
-      "sha": "ce4a24bc749f44a38a0f38bd8dec6910e986b80e",
-      "message": "Tollmen camp rescue without 0198 on the list; bot stops hoarding",
-      "updated": "2026-12-04T02:01Z",
+      "sha": "e5225b1c735034f3ad3e35f4e181b7f868cab814",
+      "message": "Warn once when leaving Camp Mercer without the radio",
+      "updated": "2026-12-04T03:44Z",
       "pr": "4"
     }
   }
