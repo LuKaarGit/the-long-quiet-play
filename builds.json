@@ -27,6 +27,13 @@
       "message": "Unit tests for the radio, radio intel and the PR 4 bot fixes",
       "updated": "2026-12-05T00:54Z",
       "pr": "5"
+    },
+    "previews/pr-6": {
+      "label": "PR #6: Ten improvements: spirits, seasons as a slope, Ruiz's table, readouts for cold and food",
+      "sha": "ec3bb02c6308a3bd019866f9dcde9ea9f7cf6f39",
+      "message": "Ten improvements from a design review: spirits, seasons as a slope, long nights, Ruiz's table, a list near the ridge, enemy nerve, names of the dead, hot meals, and two readouts",
+      "updated": "2026-12-05T22:29Z",
+      "pr": "6"
     }
   }
 }
