@@ -20,6 +20,13 @@
       "message": "Bot: food first, fresh hunting ground, flee gangs unarmed, keep cloth",
       "updated": "2026-12-04T05:51Z",
       "pr": "4"
+    },
+    "previews/pr-5": {
+      "label": "PR #5: Radio intel: Ruiz's wish list on the air, Tollmen patrol talk, bots that listen",
+      "sha": "843c6cd2c43d3bf7553d315f67f7bd4c722c56e1",
+      "message": "Unit tests for the radio, radio intel and the PR 4 bot fixes",
+      "updated": "2026-12-05T00:54Z",
+      "pr": "5"
     }
   }
 }
