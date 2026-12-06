@@ -30,9 +30,9 @@
     },
     "previews/pr-6": {
       "label": "PR #6: Ten improvements: spirits, seasons as a slope, Ruiz's table, readouts for cold and food",
-      "sha": "ec3bb02c6308a3bd019866f9dcde9ea9f7cf6f39",
-      "message": "Ten improvements from a design review: spirits, seasons as a slope, long nights, Ruiz's table, a list near the ridge, enemy nerve, names of the dead, hot meals, and two readouts",
-      "updated": "2026-12-05T22:29Z",
+      "sha": "291db9edc7b254dc744608026ca60cadea02d374",
+      "message": "README and BALANCE notes for the five follow-ups",
+      "updated": "2026-12-06T17:56Z",
       "pr": "6"
     }
   }
