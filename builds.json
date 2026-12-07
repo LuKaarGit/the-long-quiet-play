@@ -30,9 +30,9 @@
     },
     "previews/pr-6": {
       "label": "PR #6: Fifteen improvements: spirits, seasons as a slope, Ruiz's table and company, readouts for cold and food",
-      "sha": "5bc1ab9d3a1118acdb817b58fe2276a01db02142",
-      "message": "Fix five bugs from the PR 6 playtest",
-      "updated": "2026-12-07T03:23Z",
+      "sha": "9c4734db8aab1817590337d41b1d3f8790e6a045",
+      "message": "Food pass: hunger 2.2 -> 2.0 a watch, wild forage worth more, 14 breakfasts at Ruiz's",
+      "updated": "2026-12-07T03:38Z",
       "pr": "6"
     }
   }
