@@ -30,9 +30,9 @@
     },
     "previews/pr-6": {
       "label": "PR #6: Fifteen improvements: spirits, seasons as a slope, Ruiz's table and company, readouts for cold and food",
-      "sha": "09aa94f62ba0ee269041aec57fd6e036e13e8826",
-      "message": "Cold pass: rarer winter clothes, fur and wool recipes, hot stones, deadfall, wind, wet cotton, dusk frost warning",
-      "updated": "2026-12-07T03:51Z",
+      "sha": "0269580a54c1fba5d7e0818aa5379d577ed11709",
+      "message": "API keeps up with the cold: cold line in text/compact views, tonight and dusk warning in state, item charges, recipes short on moves, dev loc on the place; dusk warning counts shelter and bedding",
+      "updated": "2026-12-07T04:05Z",
       "pr": "6"
     }
   }
