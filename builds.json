@@ -30,9 +30,9 @@
     },
     "previews/pr-6": {
       "label": "PR #6: Fifteen improvements: spirits, seasons as a slope, Ruiz's table and company, readouts for cold and food",
-      "sha": "0269580a54c1fba5d7e0818aa5379d577ed11709",
-      "message": "API keeps up with the cold: cold line in text/compact views, tonight and dusk warning in state, item charges, recipes short on moves, dev loc on the place; dusk warning counts shelter and bedding",
-      "updated": "2026-12-07T04:05Z",
+      "sha": "f54cfc5f9b7979b4530ca7caa4a84da8b573a659",
+      "message": "API: tonight.warning is live for where you stand (dusk_warning keeps the logged line); held and worn items carry charges, hot_watches and cond",
+      "updated": "2026-12-07T04:10Z",
       "pr": "6"
     }
   }
