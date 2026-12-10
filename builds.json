@@ -37,9 +37,9 @@
     },
     "previews/pr-7": {
       "label": "PR #7: Feel-playtest fixes: 14 bugs, rare snow boots, spirits that can fall",
-      "sha": "c220a4f77070f6a6edcf00e45dbc9530afb71c41",
-      "message": "Feel-playtest fixes: 14 bugs, Guard snow boots, spirits that can fall",
-      "updated": "2026-12-10T01:23Z",
+      "sha": "758907a7093bf168e366618c4efcdd18706b982e",
+      "message": "Spirits: a way back from a slow slide",
+      "updated": "2026-12-10T01:40Z",
       "pr": "7"
     }
   }
