@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "9c3e8c56dfb9a1d9b6ee1b56328d4f00c10529df",
-      "message": "PR 8 round two: fixes from the 50-game sim and 5 API runs",
-      "updated": "2026-12-10T05:23Z",
+      "sha": "b52a70f22314210058ed36bdd5fff743f26d12e6",
+      "message": "PR 8 round three: trader trade limit, late food, mushrooms, snowshoes",
+      "updated": "2026-12-10T21:23Z",
       "pr": "8"
     }
   }
