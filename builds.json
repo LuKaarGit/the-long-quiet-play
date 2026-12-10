@@ -37,9 +37,9 @@
     },
     "previews/pr-7": {
       "label": "PR #7: Feel-playtest fixes: 14 bugs, rare snow boots, spirits that can fall",
-      "sha": "9aceae8562dfe895bc575fa25719de920aee7953",
-      "message": "Full run logs, shared by bot sims and API runs",
-      "updated": "2026-12-10T01:45Z",
+      "sha": "11cf04dc41cfcf41b8e788c6830dd8a07a5d9a35",
+      "message": "Spirits: list the day's comforts in the dawn breakdown",
+      "updated": "2026-12-10T01:56Z",
       "pr": "7"
     }
   }
