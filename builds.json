@@ -34,6 +34,13 @@
       "message": "API: tonight.warning is live for where you stand (dusk_warning keeps the logged line); held and worn items carry charges, hot_watches and cond",
       "updated": "2026-12-07T04:10Z",
       "pr": "6"
+    },
+    "previews/pr-7": {
+      "label": "PR #7: Feel-playtest fixes: 14 bugs, rare snow boots, spirits that can fall",
+      "sha": "c220a4f77070f6a6edcf00e45dbc9530afb71c41",
+      "message": "Feel-playtest fixes: 14 bugs, Guard snow boots, spirits that can fall",
+      "updated": "2026-12-10T01:23Z",
+      "pr": "7"
     }
   }
 }
