@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "b52a70f22314210058ed36bdd5fff743f26d12e6",
-      "message": "PR 8 round three: trader trade limit, late food, mushrooms, snowshoes",
-      "updated": "2026-12-10T21:23Z",
+      "sha": "71dbe8956043f675d702e0bd86012fdd5dbba8bb",
+      "message": "PR 8 round four: snowshoes that get used, withy lacing, fever while starving",
+      "updated": "2026-12-10T21:54Z",
       "pr": "8"
     }
   }
