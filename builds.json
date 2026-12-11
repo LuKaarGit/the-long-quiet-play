@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "71dbe8956043f675d702e0bd86012fdd5dbba8bb",
-      "message": "PR 8 round four: snowshoes that get used, withy lacing, fever while starving",
-      "updated": "2026-12-10T21:54Z",
+      "sha": "2afc47ba37e5f91fa44a29b65779997104290386",
+      "message": "Snowshoes take 2 cord again; braid rags into cord",
+      "updated": "2026-12-11T01:13Z",
       "pr": "8"
     }
   }
