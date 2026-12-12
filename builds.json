@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "887cf64b9a20fc805e1274060fb85dc599bcb30f",
-      "message": "PR 8 round eight: serum bot walks to the plane, drops on easy ground, more weather, late spirits",
-      "updated": "2026-12-12T21:45Z",
+      "sha": "4c7833ff0df290078441afbbcafc5238432766a7",
+      "message": "Round nine: drops always come, matches in the crate, bow drill first, wider plane window",
+      "updated": "2026-12-12T23:03Z",
       "pr": "8"
     }
   }
