@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "0a7659fdfbcae994d84811c5591ae7caa0e5d993",
-      "message": "README: API keeps 40 run logs",
-      "updated": "2026-12-12T02:57Z",
+      "sha": "43523b16f7b60073edc2297d8651a819412f13b0",
+      "message": "PR 8 round seven: drops all winter, an unpredictable plane, slower minor infections",
+      "updated": "2026-12-12T05:00Z",
       "pr": "8"
     }
   }
