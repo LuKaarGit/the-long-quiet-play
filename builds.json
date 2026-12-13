@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "4c7833ff0df290078441afbbcafc5238432766a7",
-      "message": "Round nine: drops always come, matches in the crate, bow drill first, wider plane window",
-      "updated": "2026-12-12T23:03Z",
+      "sha": "e9fecdfe068cbfab4803094e70de9153dba7faff",
+      "message": "Round ten: wood and kindling on the ground in woods and brush, kindling in drops, bot keeps its fire kit",
+      "updated": "2026-12-13T00:27Z",
       "pr": "8"
     }
   }
