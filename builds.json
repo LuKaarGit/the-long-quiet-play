@@ -51,9 +51,9 @@
     },
     "previews/pr-9": {
       "label": "PR #9: API: see and do what the game's screens do, and no more",
-      "sha": "aec5ac4357d8b0765026378fa1c1cf8d1ed5a9fd",
-      "message": "API: see and do what the game's screens do, and no more",
-      "updated": "2026-12-13T01:21Z",
+      "sha": "75eb4d272c01afbeff0f44a90a8e35e999415567",
+      "message": "Fix what confused the first blind API playtest",
+      "updated": "2026-12-13T01:47Z",
       "pr": "9"
     }
   }
