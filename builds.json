@@ -44,9 +44,9 @@
     },
     "previews/pr-8": {
       "label": "PR #8: Fixes from the 10-run API report: huddle, fire supplies, trader boots, late food, playstyles",
-      "sha": "7dd3942bf599e93a3a728ac0ddc3648e220f5842",
-      "message": "Round eleven: the bot stands and fights dogs, hogs and bears instead of running from arm's length",
-      "updated": "2026-12-13T01:01Z",
+      "sha": "cc54372011611d4cee4c5fcbffc25ca9eef845b2",
+      "message": "Round twelve: the bot plays the quest out",
+      "updated": "2026-12-13T02:04Z",
       "pr": "8"
     },
     "previews/pr-9": {
