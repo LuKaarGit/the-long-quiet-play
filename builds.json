@@ -55,6 +55,13 @@
       "message": "Merge api-report-fixes (round twelve) into api-ui-parity",
       "updated": "2026-12-13T05:53Z",
       "pr": "9"
+    },
+    "previews/pr-11": {
+      "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
+      "sha": "26b0f87e4ee281e6b88e5520084c61a20c83152c",
+      "message": "BALANCE: round 15 review notes and sim comparison",
+      "updated": "2026-12-20T18:14Z",
+      "pr": "11"
     }
   }
 }
