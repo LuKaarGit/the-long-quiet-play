@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "83bb8fb81bc4322485e4f04cf39414899f092e44",
-      "message": "Round 18 third pass: bridge step-back, go wades and river banks, broadcast hold, no-room wording",
-      "updated": "2026-12-21T16:54Z",
+      "sha": "e2229d4b1a976414abffdf1a5115a20b81f93dee",
+      "message": "Round 18 fourth pass: unit tests and BALANCE table",
+      "updated": "2026-12-21T19:09Z",
       "pr": "11"
     }
   }
