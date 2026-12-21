@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "9a046a51f729c6e4e092287bb072d387d2c6fd02",
-      "message": "Bot uses round 17 options: roadblock food, dress all wounds, hunt near herds",
-      "updated": "2026-12-21T08:40Z",
+      "sha": "03f01742ded793ba08e5325d8e56502ef92067f5",
+      "message": "Round 18 second pass: unit tests and BALANCE table",
+      "updated": "2026-12-21T09:44Z",
       "pr": "11"
     }
   }
