@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "03f01742ded793ba08e5325d8e56502ef92067f5",
-      "message": "Round 18 second pass: unit tests and BALANCE table",
-      "updated": "2026-12-21T09:44Z",
+      "sha": "8a81387e455ee5bfc0f45a64e9f58adc1ccda83b",
+      "message": "BALANCE: round 18 first pass (code and UI review)",
+      "updated": "2026-12-21T09:48Z",
       "pr": "11"
     }
   }
