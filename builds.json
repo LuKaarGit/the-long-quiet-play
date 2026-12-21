@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "53a0fbf7490cfd64c104ebe2322790c18fcc8e8d",
-      "message": "API: item actions on the wrong thing say why instead of answering ok",
-      "updated": "2026-12-21T00:18Z",
+      "sha": "92d1be99e2c05b930b7705bbf111a7b48febdfcb",
+      "message": "Rest won't start parched or starving without force; BALANCE round 16",
+      "updated": "2026-12-21T01:07Z",
       "pr": "11"
     }
   }
