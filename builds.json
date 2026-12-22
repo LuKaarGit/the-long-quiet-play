@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "ce027844ee4527929d2c9c955618a6fb17fb519b",
-      "message": "BALANCE.md: round 24 check",
-      "updated": "2026-12-22T07:54Z",
+      "sha": "979140f8a5d8d356b4fe405e8ae4d3c76534f39f",
+      "message": "Tests: set the scene for the indoor text, the huddle nudge and take_all",
+      "updated": "2026-12-22T20:03Z",
       "pr": "11"
     }
   }
