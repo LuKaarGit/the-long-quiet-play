@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "e2229d4b1a976414abffdf1a5115a20b81f93dee",
-      "message": "Round 18 fourth pass: unit tests and BALANCE table",
-      "updated": "2026-12-21T19:09Z",
+      "sha": "f4363c0248125cd684283d3434657563891f926b",
+      "message": "Round 22: cold nights that bite, company at Hale Field, and the players' bugs",
+      "updated": "2026-12-22T05:02Z",
       "pr": "11"
     }
   }
