@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "af273131aeaa25135308b9cb8bb53bf192c1b3f7",
-      "message": "Test: the two-meal trade needs two meals to name",
-      "updated": "2026-12-22T20:52Z",
+      "sha": "b41b264f9567606854bf4e1865e82b4f5c1230be",
+      "message": "API: the last things the screens can do or show, and no free ways out",
+      "updated": "2026-12-23T01:14Z",
       "pr": "11"
     }
   }
