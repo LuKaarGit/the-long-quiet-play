@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "b41b264f9567606854bf4e1865e82b4f5c1230be",
-      "message": "API: the last things the screens can do or show, and no free ways out",
-      "updated": "2026-12-23T01:14Z",
+      "sha": "54c95d638e92b43195aaac80d3e7b7f0d2946223",
+      "message": "No cold warning beside a lit fire in the text view; the ending reads right with only Ruiz",
+      "updated": "2026-12-23T01:49Z",
       "pr": "11"
     }
   }
