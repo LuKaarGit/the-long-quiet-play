@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "104fb34c18e179ef02dcb234497bde899716ba1e",
-      "message": "Journal and end screen: one search is one time",
-      "updated": "2026-12-24T04:55Z",
+      "sha": "8b554ed53a5ee703af459b2b2d4b61ddb89de498",
+      "message": "The serum-ready note knows when you're already in Ruiz's hut",
+      "updated": "2026-12-24T05:25Z",
       "pr": "11"
     }
   }
