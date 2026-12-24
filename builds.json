@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "118caac5016a1e27763befa095a576363d34ec19",
-      "message": "The move dots, craft marks and target arrow use characters a browser can draw; a test checks every one",
-      "updated": "2026-12-24T04:52Z",
+      "sha": "104fb34c18e179ef02dcb234497bde899716ba1e",
+      "message": "Journal and end screen: one search is one time",
+      "updated": "2026-12-24T04:55Z",
       "pr": "11"
     }
   }
