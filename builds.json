@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "0013b20e9f1780746ca50c3ec4a5cb851288fa0f",
-      "message": "Round 27, tenth pass: Esc leaves every scene with a way out, the API asks before your last sheeting goes",
-      "updated": "2026-12-23T21:29Z",
+      "sha": "cb8efc5c3ea30067224eb722374d4cc2584e7d1c",
+      "message": "Round 27, recheck: men come looking if you sit still with the serum, two dogs at most on a sleeper, last wording",
+      "updated": "2026-12-24T04:43Z",
       "pr": "11"
     }
   }
