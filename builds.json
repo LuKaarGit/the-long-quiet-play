@@ -58,9 +58,9 @@
     },
     "previews/pr-11": {
       "label": "PR #11: Round 15: whole-game review and fine-tuning (crafting, bags, fights, trading, wounds, hints)",
-      "sha": "cb8efc5c3ea30067224eb722374d4cc2584e7d1c",
-      "message": "Round 27, recheck: men come looking if you sit still with the serum, two dogs at most on a sleeper, last wording",
-      "updated": "2026-12-24T04:43Z",
+      "sha": "118caac5016a1e27763befa095a576363d34ec19",
+      "message": "The move dots, craft marks and target arrow use characters a browser can draw; a test checks every one",
+      "updated": "2026-12-24T04:52Z",
       "pr": "11"
     }
   }
