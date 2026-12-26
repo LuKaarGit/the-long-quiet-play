@@ -65,9 +65,9 @@
     },
     "previews/pr-12": {
       "label": "PR #12: Fix the bugs from the 5,000-game review",
-      "sha": "51c0431c4f9124895d844df78fb37e7a5cdf1e6d",
-      "message": "Fix the bugs the 5,000-game review found",
-      "updated": "2026-12-26T17:04Z",
+      "sha": "f7e987ec23e7fb830335dc77a258f7413642e92d",
+      "message": "Journal needs in your own words, and Vance's men near their own bridge",
+      "updated": "2026-12-26T17:36Z",
       "pr": "12"
     }
   }
