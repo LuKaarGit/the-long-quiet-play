@@ -62,6 +62,13 @@
       "message": "Settle what you see and what you lost after every action, not only on a step or a watch",
       "updated": "2026-12-24T17:59Z",
       "pr": "11"
+    },
+    "previews/pr-12": {
+      "label": "PR #12: Fix the bugs from the 5,000-game review",
+      "sha": "51c0431c4f9124895d844df78fb37e7a5cdf1e6d",
+      "message": "Fix the bugs the 5,000-game review found",
+      "updated": "2026-12-26T17:04Z",
+      "pr": "12"
     }
   }
 }
