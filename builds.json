@@ -69,6 +69,13 @@
       "message": "Journal needs in your own words, and Vance's men near their own bridge",
       "updated": "2026-12-26T17:36Z",
       "pr": "12"
+    },
+    "previews/pr-13": {
+      "label": "PR #13: Fix the seven \"Fix first\" bugs from the full review",
+      "sha": "a905482f19301ac20ace5e6c962dd42f8f077bef",
+      "message": "Fix the seven \"Fix first\" bugs from the review of PR 12",
+      "updated": "2026-12-29T08:46Z",
+      "pr": "13"
     }
   }
 }
